@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+13:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/0blp_qryfsil4.css","style"]
+:HL["/brand/logo/svg/milk4code-horizontal.svg","image"]
+:HL["/brand/motif/motif-bande.svg","image"]
+:HL["/_next/static/chunks/0fsm3wcqtj3lb.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"HS70Aa_page","children":[["$","div",null,{"className":"HS70Aa_text","children":[["$","img",null,{"className":"HS70Aa_logo","src":"/brand/logo/svg/milk4code-horizontal.svg","alt":""}],["$","h1",null,{"className":"HS70Aa_title","children":"Page introuvable"}],["$","p",null,{"className":"HS70Aa_lede","children":"Cette page n'existe pas ou a changé d'adresse."}],["$","a",null,{"className":"m4-button m4-button--primary","href":"/","children":"Retour à l'accueil"}]]}],["$","img",null,{"className":"HS70Aa_motif","src":"/brand/motif/motif-bande.svg","alt":""}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0fsm3wcqtj3lb.css","precedence":"next"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0blp_qryfsil4.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"fr","className":"_8kduBW_variable _4a9_3G_variable Pk6ycq_variable","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"HS70Aa_page","children":[["$","div",null,{"className":"HS70Aa_text","children":[["$","img",null,{"className":"HS70Aa_logo","src":"/brand/logo/svg/milk4code-horizontal.svg","alt":""}],["$","h1",null,{"className":"HS70Aa_title","children":"Page introuvable"}],["$","p",null,{"className":"HS70Aa_lede","children":"Cette page n'existe pas ou a changé d'adresse."}],["$","a",null,{"className":"m4-button m4-button--primary","href":"/","children":"Retour à l'accueil"}]]}],["$","img",null,{"className":"HS70Aa_motif","src":"/brand/motif/motif-bande.svg","alt":""}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0fsm3wcqtj3lb.css","precedence":"next"}]]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page introuvable · Milk4Code"}],["$","meta","1",{"name":"description","content":"Milk4Code, studio de design, développement et motion basé à Dakar."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","link","3",{"rel":"icon","href":"/brand/favicon/favicon.svg"}],["$","link","4",{"rel":"apple-touch-icon","href":"/brand/favicon/apple-touch-icon.png"}],["$","$L13","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$6"}},"a":"$@15","u":"$@16","b":"PjEOYRD4G4Kd5s9VM6joF"}
+d:null
+6:300
+16:true
+6:C
+15:0
+8:"$undefined"
+5:"$undefined"
+14:"$undefined"
+e:"$undefined"

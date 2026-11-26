@@ -1,0 +1,31 @@
+# Cloudflare Pages : en-têtes de cache et de sécurité.
+# Cloudflare additionne les en-têtes de toutes les règles qui correspondent :
+# le cache du HTML est donc posé sur des chemins qui ne recoupent pas les fichiers à cache long.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# HTML : pages (adresses finissant par /) et page 404
+/
+  Cache-Control: public, max-age=3600
+
+/*/
+  Cache-Control: public, max-age=3600
+
+/404.html
+  Cache-Control: public, max-age=3600
+
+# Seuls les fichiers à nom haché (/_next/static) sont immuables.
+# Médias, textures et images de partage sont regénérés sur place (mêmes noms) : 7 jours, sans immutable.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/media/*
+  Cache-Control: public, max-age=604800
+
+/textures/*
+  Cache-Control: public, max-age=604800
+
+/og/*
+  Cache-Control: public, max-age=604800
